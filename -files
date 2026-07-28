@@ -1,0 +1,51 @@
+[33m4138014[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Removed API key
+ .../java/com/voiceassistant/ai/GeminiClient.java   | 32 [31m----------------------[m
+ .../java/com/voiceassistant/ai/GeminiProvider.java | 30 [31m--------------------[m
+ src/main/resources/application.properties          |  2 [31m--[m
+ 3 files changed, 64 deletions(-)
+[33m8a61ead[m first Commit
+ pom.xml | 2 [31m--[m
+ 1 file changed, 2 deletions(-)
+[33md28d18b[m MyVoiceAssistant
+ .classpath                                         |   49 [32m+[m
+ .gitignore                                         |    2 [32m+[m
+ .project                                           |   37 [32m+[m
+ .settings/.jsdtscope                               |   12 [32m+[m
+ .settings/org.eclipse.core.resources.prefs         |    4 [32m+[m
+ .settings/org.eclipse.jdt.core.prefs               |   10 [32m+[m
+ .settings/org.eclipse.m2e.core.prefs               |    4 [32m+[m
+ .settings/org.eclipse.wst.common.component         |    8 [32m+[m
+ .../org.eclipse.wst.common.project.facet.core.xml  |   10 [32m+[m
+ .../org.eclipse.wst.jsdt.ui.superType.container    |    1 [32m+[m
+ .settings/org.eclipse.wst.jsdt.ui.superType.name   |    1 [32m+[m
+ pom.xml                                            |   78 [32m++[m
+ src/main/java/com/voiceassistant/ai/AIEngine.java  |   19 [32m+[m
+ .../java/com/voiceassistant/ai/AIProvider.java     |    7 [32m+[m
+ .../java/com/voiceassistant/ai/ChatMemory.java     |   57 [32m+[m
+ .../java/com/voiceassistant/ai/GeminiClient.java   |   32 [32m+[m
+ .../java/com/voiceassistant/ai/GeminiProvider.java |   30 [32m+[m
+ src/main/java/com/voiceassistant/ai/Message.java   |   23 [32m+[m
+ .../java/com/voiceassistant/ai/OllamaClient.java   |   88 [32m++[m
+ .../java/com/voiceassistant/ai/OllamaProvider.java |   23 [32m+[m
+ .../java/com/voiceassistant/ai/OpenAIProvider.java |   12 [32m+[m
+ .../java/com/voiceassistant/command/Command.java   |   24 [32m+[m
+ .../voiceassistant/command/CommandProcessor.java   |  125 [32m++[m
+ .../com/voiceassistant/commands/DateCommand.java   |   26 [32m+[m
+ .../com/voiceassistant/commands/HelloCommand.java  |   20 [32m+[m
+ .../com/voiceassistant/commands/HelpCommand.java   |   25 [32m+[m
+ .../com/voiceassistant/commands/TimeCommand.java   |   28 [32m+[m
+ .../com/voiceassistant/config/ConfigLoader.java    |   46 [32m+[m
+ .../controller/AssistantServlet.java               |   38 [32m+[m
+ .../com/voiceassistant/controller/TestServlet.java |   31 [32m+[m
+ .../voiceassistant/model/AssistantResponse.java    |   46 [32m+[m
+ src/main/java/com/voiceassistant/model/Intent.java |   32 [32m+[m
+ .../voiceassistant/service/AssistantService.java   |   21 [32m+[m
+ .../com/voiceassistant/util/IntentMatcher.java     |   23 [32m+[m
+ src/main/resources/application.properties          |    2 [32m+[m
+ src/main/webapp/META-INF/MANIFEST.MF               |    3 [32m+[m
+ src/main/webapp/WEB-INF/lib/ojdbc17.jar            |  Bin [31m0[m -> [32m7626718[m bytes
+ src/main/webapp/WEB-INF/web.xml                    |    7 [32m+[m
+ src/main/webapp/index.html                         | 1223 [32m++++++++++++++++++++[m
+ src/main/webapp/script.js                          |   97 [32m++[m
+ src/main/webapp/style.css                          |  156 [32m+++[m
+ 41 files changed, 2480 insertions(+)
